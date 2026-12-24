@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Logo sekolah">
+  <circle cx="40" cy="40" r="38" fill="#0f3d3e"/>
+  <circle cx="40" cy="40" r="32" fill="none" stroke="#d4b45a" stroke-width="3"/>
+  <path d="M40 14 L46.5 30.5 L64 30.5 L50 41 L55.5 58 L40 47.5 L24.5 58 L30 41 L16 30.5 L33.5 30.5 Z" fill="#d4b45a"/>
+  <rect x="28" y="60" width="24" height="4" rx="1" fill="#f4efe2"/>
+</svg>
